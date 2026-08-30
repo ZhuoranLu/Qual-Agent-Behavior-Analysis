@@ -1,0 +1,6 @@
+# AutoTraceGT — runtime dependencies (versions used for the reported runs)
+openai>=1.60,<3            # OpenAI-compatible chat client (sync + async)
+python-dotenv>=1.0         # loads API keys from .env
+numpy>=1.26                # sampling policies, embedding retrieval
+huggingface-hub>=0.25      # only for utils/trajectory_processing.load_dataset()
+scikit-learn>=1.4          # only for utils/cluster_embeddings.py (cluster sidecar)
